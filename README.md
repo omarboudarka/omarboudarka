@@ -1,4 +1,13 @@
-## Hi there 👋
+# Hi, I'm Omar Boudarka
+
+Data Science & Applied AI student at **EPFL**, focused on  
+**data analysis, machine learning, and insight-driven systems**.
+
+- 📊 Data analysis & visualization (Page-to-Screen)
+- 🤖 ML & LLM-based systems (evaluation, RAG, agents)
+- 🧠 Product-oriented, end-to-end approach
+
+**Stack:** Python • Pandas • NumPy • ML • LLMs • Docker
 
 <!--
 **omarboudarka/omarboudarka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
